@@ -42,5 +42,22 @@ Para ejecutar este proyecto localmente, sigue los siguientes pasos:
 
 ### **1️⃣ Clonar el repositorio**
 ```bash
-git clone https://github.com/tu_usuario/tu_repositorio.git
-cd tu_repositorio
+git clone https://github.com/miller862/Opinion-Analysis-with-ML.git
+cd Opinion-Analysis-with-ML
+```
+
+---
+
+## 🌐 **Versión para el sitio**
+`3.Python_sitio/cuatro_formas_de_agrupar.ipynb` retoma el clustering con una pregunta: ¿los grupos que salen de las respuestas de actitud coinciden con la etiqueta política de cada persona?
+
+- 🔹 Agrupa a 132 encuestados según 17 respuestas de actitud (frases del debate público y opinión sobre ocho países).
+- 🔹 Compara cuatro algoritmos: K-means, E-means, O-means y D-means (paquete [d-means](https://github.com/gogoymh/d-means)).
+- 🔹 Mide cada partición contra tres bloques armados con la etiqueta política.
+- 🔹 En D-means, una regresión logística con validación cruzada decide los casos dudosos.
+
+Está en español e inglés y se publica en [manuelmiller.com.ar](https://manuelmiller.com.ar/proyectos/clustering/). Para ejecutarlo:
+
+```bash
+pip install pandas openpyxl scikit-learn matplotlib git+https://github.com/gogoymh/d-means
+```
